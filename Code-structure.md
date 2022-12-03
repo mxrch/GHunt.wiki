@@ -30,7 +30,7 @@ These are simply the modules that will be available via the CLI.
 
 # ghunt/objects
 
-These are the data structure classes, a bit like the templates in Golang.\
+These are the data structure classes, a bit like the models in Golang.\
 This may be subject to change, for now it's like this. 😄 
 
 # ghunt/parsers
