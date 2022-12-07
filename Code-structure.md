@@ -16,7 +16,7 @@ Examples:
 - **ia.py** - A wrapper that uses the Vision API to detect a face on a picture (the wrapper allows to manage the rate-limit, and display directly the result)
 - **knowledge.py** - All the functions that will interact with the GHunt knowledge (we'll talk about it later)
 - **listener.py** - The server that allows to receive the data sent by [GHunt Companion](https://github.com/mxrch/ghunt_companion)
-- playgames.py** - A wrapper that uses the PlayGames API to retrieve game data from a user
+- **playgames.py** - A wrapper that uses the PlayGames API to retrieve game data from a user
 - **utils.py** - Everyday functions, which don't really have a place elsewhere
 
 # ghunt/knowledge
